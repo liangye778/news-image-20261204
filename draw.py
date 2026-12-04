@@ -85,9 +85,9 @@ def main():
            font=font(SANS_B, 27), fill=INK)
     d.text((tx, ly + 64), "33 across Ukraine in 3 days",
            font=font(SANS_B, 27), fill=INK)
-    body = ("A Russian drone hits a shopping centre in Kyiv, killing 4 — the third "
-            "straight day of strikes. Kyiv mourns 13 killed in the capital on "
-            "2–3 Dec; Germany summons Russia's envoy over its damaged embassy.")
+    body = ("A Russian drone hits a Kyiv shopping centre, killing 4 — day 3 of "
+            "strikes. Kyiv mourns 13 killed in the capital; Germany summons "
+            "Russia's envoy over its damaged embassy.")
     draw_wrapped(d, tx, ly + 100, body, font(SANS, 14), 640, INK, 19)
 
     # drawn globe, right of lead
